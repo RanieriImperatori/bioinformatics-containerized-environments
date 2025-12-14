@@ -35,7 +35,7 @@ Próprio para:
 Cada ferramenta possui um container próprio, altamente minimalista, baseado em `debian:bookworm-slim` e contendo apenas suas dependências runtime.
 
 Benefícios:
-- **Imagens pequenas** (15–80 MB por ferramenta)
+- **Imagens pequenas**
 - **Menor superfície de vulnerabilidade**
 - **Reprodutibilidade** e versionamento por ferramenta
 - **Deploy rápido** em clusters e plataformas cloud
